@@ -1,0 +1,32 @@
+{
+  "SidePocketTile": {
+    "source": "/mnt/data/PoolBoy_R16_GreenStrip_FIX/SM_SidePocketTile_R16_NoGreenStreak.glb",
+    "output": "SM_SidePocketTile_R17_NoLegacyGreen.glb",
+    "legacy_basecolor_green_atlas_pixels_replaced": 962466,
+    "total_texture_pixels": 4194304,
+    "mesh_geometry_and_uv_unchanged": true,
+    "other_materials_unchanged": true,
+    "original_playfield_cushions_and_cups_unchanged": true
+  },
+  "CornerTile": {
+    "source": "/mnt/data/PoolBoy_R16_GreenStrip_FIX/SM_CornerTile_R16_NoGreenStreak.glb",
+    "output": "SM_CornerTile_R17_NoLegacyGreen.glb",
+    "legacy_basecolor_green_atlas_pixels_replaced": 962466,
+    "total_texture_pixels": 4194304,
+    "mesh_geometry_and_uv_unchanged": true,
+    "other_materials_unchanged": true,
+    "original_playfield_cushions_and_cups_unchanged": true
+  },
+  "assembled": {
+    "file": "SM_SixTile_Tabletop_R17_NoLegacyGreen.glb",
+    "face_count": 964344,
+    "placements": [
+      ["CornerTile", "SW", [1, 1], [-0.77104, -0.337582, 0]],
+      ["CornerTile", "NW", [1, -1], [-0.77104, 0.337582, 0]],
+      ["CornerTile", "SE", [-1, 1], [0.77104, -0.337582, 0]],
+      ["CornerTile", "NE", [-1, -1], [0.77104, 0.337582, 0]],
+      ["SidePocketTile", "South", [1, 1], [0, -0.337582, 0]],
+      ["SidePocketTile", "North", [1, -1], [0, 0.337582, 0]]
+    ]
+  }
+}
